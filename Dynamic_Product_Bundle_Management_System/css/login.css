@@ -1,0 +1,270 @@
+/* 1. Global Reset & Base */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Open Sans', Arial, sans-serif;
+    background-color: #FAF9F6;
+    color: #18181B;
+    line-height: 1.5;
+    min-height: 100vh;
+}
+
+a {
+    text-decoration: none;
+    color: #18181B;
+}
+
+button {
+    cursor: pointer;
+    border: none;
+    background: none;
+}
+
+/* 2. Header & Navigation */
+.navbar {
+    background-color: #FFFFFF;
+    border-bottom: 1px solid #E7E5E4;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.nav-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 14px 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.brand-logo {
+    display: flex;
+    align-items: center;
+}
+
+.logo-text {
+    font-size: 24px;
+    font-weight: 800;
+    letter-spacing: 2px;
+    color: #6B1426;
+}
+
+.nav-actions {
+    display: flex;
+    align-items: center;
+}
+
+.nav-back-link {
+    font-size: 14px;
+    font-weight: 600;
+    color: #6B1426;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    transition: 0.2s ease;
+}
+
+.nav-back-link:hover {
+    color: #540F1E;
+}
+
+/* 3. Auth Page Container & Card */
+.auth-page-wrapper {
+    min-height: calc(100vh - 80px);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 40px 20px;
+    background: linear-gradient(135deg, #FBF9F7 0%, #F5EFEA 100%);
+}
+
+.auth-card {
+    width: 100%;
+    max-width: 460px;
+    background-color: #FFFFFF;
+    border-radius: 16px;
+    border: 1px solid #E7E5E4;
+    box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.08), 0 8px 10px -6px rgba(0, 0, 0, 0.04);
+    padding: 40px 36px;
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+
+.auth-header {
+    text-align: center;
+}
+
+.auth-logo {
+    font-size: 29px;
+    font-weight: 800;
+    color: #6B1426;
+    letter-spacing: 2px;
+    display: inline-block;
+    margin-bottom: 8px;
+}
+
+.auth-title {
+    font-size: 22px;
+    font-weight: 800;
+    color: #18181B;
+}
+
+.auth-subtitle {
+    font-size: 14px;
+    color: #71717A;
+    margin-top: 4px;
+}
+
+/* 4. Auth Tabs (Sign In / Create Account) */
+.auth-tabs {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    background-color: #FAFAF9;
+    border-radius: 50px;
+    padding: 4px;
+    border: 1px solid #E7E5E4;
+}
+
+.auth-tab-btn {
+    padding: 10px;
+    text-align: center;
+    font-weight: 600;
+    font-size: 14px;
+    color: #71717A;
+    border-radius: 50px;
+    cursor: pointer;
+    transition: 0.25s ease;
+}
+
+.auth-tab-btn.active {
+    background-color: #6B1426;
+    color: #FFFFFF;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.08);
+}
+
+/* 5. Form Elements */
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.form-label {
+    font-size: 14px;
+    font-weight: 600;
+    color: #18181B;
+}
+
+.form-input {
+    width: 100%;
+    padding: 12px 16px;
+    border-radius: 10px;
+    border: 1.5px solid #E7E5E4;
+    background-color: #FFFFFF;
+    font-size: 15px;
+    font-family: 'Open Sans', Arial, sans-serif;
+    transition: 0.25s ease;
+}
+
+.form-input:focus {
+    outline: none;
+    border-color: #6B1426;
+    box-shadow: 0 0 0 3px rgba(107, 20, 38, 0.12);
+}
+
+.form-row-space {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    font-size: 14px;
+}
+
+.remember-checkbox {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    cursor: pointer;
+    color: #71717A;
+}
+
+.remember-checkbox input {
+    accent-color: #6B1426;
+}
+
+.forgot-link {
+    color: #6B1426;
+    font-weight: 600;
+    text-decoration: underline;
+}
+
+.btn-auth-submit {
+    width: 100%;
+    background-color: #6B1426;
+    color: #FFFFFF;
+    font-size: 16px;
+    font-weight: 700;
+    padding: 14px;
+    border-radius: 50px;
+    cursor: pointer;
+    transition: 0.25s ease;
+    box-shadow: 0 4px 12px rgba(107, 20, 38, 0.25);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+}
+
+.btn-auth-submit:hover {
+    background-color: #540F1E;
+    transform: translateY(-1px);
+}
+
+.auth-footer-text {
+    text-align: center;
+    font-size: 14px;
+    color: #71717A;
+    margin-top: 10px;
+}
+
+.auth-footer-text a {
+    color: #6B1426;
+    font-weight: 700;
+}
+
+/* 6. Server-Side Flash Alert Messages */
+.flash-alert {
+    padding: 12px 14px;
+    border-radius: 10px;
+    font-size: 14px;
+    font-weight: 600;
+    line-height: 1.4;
+}
+
+.flash-success {
+    background-color: #DCFCE7;
+    color: #15803D;
+    border: 1px solid #BBF7D0;
+}
+
+.flash-error {
+    background-color: #FEF2F2;
+    color: #B91C1C;
+    border: 1px solid #FECACA;
+}
+
+/* 7. Responsive Mobile Styles */
+@media (max-width: 540px) {
+    .auth-page-wrapper {
+        padding: 20px 14px;
+    }
+
+    .auth-card {
+        padding: 28px 20px;
+    }
+}
